@@ -1,6 +1,6 @@
 ---
 season: 2026
-version: 1795981147
+version: 1796213494
 weeks:
 - week: 12
   total_potential: 0
@@ -8,37 +8,37 @@ weeks:
   picks:
     andy:
       pick: Nabers +60 receiving
-      status: pending
+      status: ai_won
       worst: false
       odds: ''
     adam:
       pick: C. McCaffrey O 52.5 rush yards
-      status: pending
+      status: ai_won
       worst: false
       odds: ''
     sam:
       pick: Bengals ML
-      status: pending
+      status: ai_won
       worst: false
       odds: ''
     jeff:
       pick: Vikings -6.5
-      status: pending
+      status: ai_won
       worst: false
       odds: ''
     mr_gaddi:
       pick: Giants ML
-      status: pending
+      status: ai_won
       worst: false
       odds: ''
     brad:
       pick: Texans ML
-      status: pending
+      status: ai_won
       worst: false
       odds: ''
     joe:
       pick: JSN anytime TD
-      status: pending
+      status: ai_won
       worst: false
       odds: ''
     jma:
@@ -48,27 +48,27 @@ weeks:
       odds: ''
     mike:
       pick: Nico Collin's over 61 rec
-      status: pending
+      status: ai_won
       worst: false
       odds: ''
     daniel:
       pick: M Gesicki (CIN) 3+ receptions
-      status: pending
+      status: ai_lost
       worst: false
       odds: ''
     josh:
       pick: Seahawks ML
-      status: pending
+      status: ai_lost
       worst: false
       odds: ''
     yerkes:
       pick: Fernando Mendoza 200+ passing
-      status: pending
+      status: ai_lost
       worst: false
       odds: ''
     piers:
       pick: Bijan Robinson O 70+ rush yards
-      status: pending
+      status: ai_won
       worst: false
       odds: ''
 - week: 11
