@@ -43,7 +43,7 @@ weeks:
       odds: ''
     jma:
       pick: B Robinson Anytime TD
-      status: pending
+      status: won
       worst: false
       odds: ''
     mike:
@@ -102,7 +102,7 @@ weeks:
       odds: ''
     brad:
       pick: Bears alt -3.5
-      status: pending
+      status: won
       worst: false
       odds: ''
     joe:
@@ -112,12 +112,12 @@ weeks:
       odds: ''
     jma:
       pick: Cook anytime TD
-      status: pending
+      status: won
       worst: false
       odds: ''
     mike:
       pick: Coleman Over
-      status: pending
+      status: lost
       worst: false
       odds: ''
     daniel:
@@ -127,7 +127,7 @@ weeks:
       odds: ''
     josh:
       pick: Panthers alt +3.5
-      status: pending
+      status: won
       worst: false
       odds: ''
     yerkes:
@@ -156,7 +156,7 @@ weeks:
       odds: ''
     sam:
       pick: Tyler Warren over receiving yards
-      status: pending
+      status: lost
       worst: false
       odds: ''
     jeff:
@@ -181,12 +181,12 @@ weeks:
       odds: ''
     jma:
       pick: Cook anytime TD
-      status: pending
+      status: won
       worst: false
       odds: ''
     mike:
       pick: Chase anytime TD
-      status: pending
+      status: lost
       worst: false
       odds: ''
     daniel:
