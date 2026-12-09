@@ -1,6 +1,6 @@
 ---
 season: 2026
-version: 1796585768
+version: 1796776296
 weeks:
 - week: 13
   total_potential: 0
@@ -8,12 +8,12 @@ weeks:
   picks:
     andy:
       pick: Bears ML
-      status: pending
+      status: ai_won
       worst: false
       odds: ''
     adam:
       pick: Chargers +5.5
-      status: pending
+      status: ai_lost
       worst: false
       odds: ''
     sam:
@@ -23,22 +23,22 @@ weeks:
       odds: ''
     jeff:
       pick: Detroit -6.5
-      status: pending
+      status: ai_won
       worst: false
       odds: ''
     mr_gaddi:
       pick: Vikings ml
-      status: pending
+      status: ai_won
       worst: false
       odds: ''
     brad:
       pick: Bears/Jags ALT Under 50.5
-      status: pending
+      status: ai_won
       worst: false
       odds: ''
     joe:
       pick: Diggs OVER 43.5 receiving yards
-      status: pending
+      status: ai_lost
       worst: false
       odds: ''
     jma:
@@ -53,12 +53,12 @@ weeks:
       odds: ''
     daniel:
       pick: Kalif Raymond o23.5 rec yds
-      status: pending
+      status: ai_lost
       worst: false
       odds: ''
     josh:
       pick: Josh Allen longest rush OVER 12.5 yards
-      status: pending
+      status: ai_won
       worst: false
       odds: ''
     yerkes:
@@ -68,7 +68,7 @@ weeks:
       odds: ''
     piers:
       pick: Jared Goff 200+ passing yards
-      status: pending
+      status: ai_won
       worst: false
       odds: ''
 - week: 12
