@@ -1,43 +1,43 @@
 ---
 season: 2026
-version: 1797132386
+version: 1797216499
 weeks:
 - week: 14
   total_potential: 0
   worst_rationale: ___
   picks:
     andy:
-      pick: ___
+      pick: Rome +4 receptions
       status: pending
       worst: false
-      odds: ''
+      odds: "-143"
     adam:
-      pick: ___
+      pick: Bills -2.5
       status: pending
       worst: false
-      odds: ''
+      odds: "-152"
     sam:
-      pick: ___
+      pick: Saquon over 56.6 rushing yards
       status: pending
       worst: false
       odds: ''
     jeff:
-      pick: ___
+      pick: GB/Buf over 51
       status: pending
       worst: false
-      odds: ''
+      odds: "-114"
     mr_gaddi:
-      pick: ___
+      pick: C. McCaffrey Anytime TD
       status: pending
       worst: false
-      odds: ''
+      odds: "-162"
     brad:
       pick: Bears -7.5 Alt
       status: pending
       worst: false
-      odds: ''
+      odds: "-345"
     joe:
-      pick: ___
+      pick: LaPorta over 3.5 receptions
       status: pending
       worst: false
       odds: ''
@@ -45,17 +45,17 @@ weeks:
       pick: Cook anytime TD
       status: pending
       worst: false
-      odds: ''
+      odds: "-165"
     mike:
       pick: ___
       status: pending
       worst: false
       odds: ''
     daniel:
-      pick: ___
+      pick: Texans ML
       status: pending
       worst: false
-      odds: ''
+      odds: "-159"
     josh:
       pick: Browns ML
       status: pending
@@ -67,10 +67,10 @@ weeks:
       worst: false
       odds: ''
     piers:
-      pick: ___
+      pick: Josh Allen 20+ rush yards
       status: pending
       worst: false
-      odds: ''
+      odds: "-315"
 - week: 13
   total_potential: 0
   worst_rationale: ___
