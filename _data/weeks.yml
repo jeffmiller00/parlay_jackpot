@@ -1,6 +1,6 @@
 ---
 season: 2026
-version: 1797784037
+version: 1797885066
 weeks:
 - week: 15
   total_potential: 0
@@ -30,12 +30,12 @@ weeks:
       pick: Malik Nabers 50+
       status: pending
       worst: false
-      odds: ''
+      odds: "-210"
     brad:
       pick: Jordan Love 200+
       status: pending
       worst: false
-      odds: ''
+      odds: "-1000"
     joe:
       pick: Tony Dickson Anytime
       status: pending
