@@ -1,6 +1,6 @@
 ---
 season: 2026
-version: 1798135203
+version: 1798163877
 weeks:
 - week: 16
   total_potential: 0
@@ -17,12 +17,12 @@ weeks:
       worst: false
       odds: ''
     sam:
-      pick: ___
+      pick: I shit my pants during mass
       status: pending
       worst: false
-      odds: ''
+      odds: "-130"
     jeff:
-      pick: ___
+      pick: Buffalo Bills -3
       status: pending
       worst: false
       odds: ''
@@ -67,7 +67,7 @@ weeks:
       worst: false
       odds: ''
     piers:
-      pick: ___
+      pick: Caleb Williams 15+ rush yards
       status: pending
       worst: false
       odds: ''
