@@ -1,13 +1,13 @@
 ---
 season: 2026
-version: 1798163877
+version: 1798221605
 weeks:
 - week: 16
   total_potential: 0
   worst_rationale: ___
   picks:
     andy:
-      pick: ___
+      pick: Panthers -3
       status: pending
       worst: false
       odds: ''
@@ -17,17 +17,17 @@ weeks:
       worst: false
       odds: ''
     sam:
-      pick: I shit my pants during mass
+      pick: Sean Tucker anytime TD
       status: pending
       worst: false
-      odds: "-130"
+      odds: "-325"
     jeff:
       pick: Buffalo Bills -3
       status: pending
       worst: false
       odds: ''
     mr_gaddi:
-      pick: ___
+      pick: D. Swift Anytime TD
       status: pending
       worst: false
       odds: ''
@@ -47,7 +47,7 @@ weeks:
       worst: false
       odds: ''
     mike:
-      pick: ___
+      pick: Monangai anytime TD
       status: pending
       worst: false
       odds: ''
