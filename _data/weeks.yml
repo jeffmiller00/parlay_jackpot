@@ -1,6 +1,6 @@
 ---
 season: 2026
-version: 1798221605
+version: 1798304589
 weeks:
 - week: 16
   total_potential: 0
@@ -10,7 +10,7 @@ weeks:
       pick: Panthers -3
       status: pending
       worst: false
-      odds: ''
+      odds: "-117"
     adam:
       pick: Packers 2+ FG
       status: pending
@@ -25,7 +25,7 @@ weeks:
       pick: Buffalo Bills -3
       status: pending
       worst: false
-      odds: ''
+      odds: "-110"
     mr_gaddi:
       pick: D. Swift Anytime TD
       status: pending
@@ -45,7 +45,7 @@ weeks:
       pick: Cook anytime TD
       status: pending
       worst: false
-      odds: ''
+      odds: "-175"
     mike:
       pick: Monangai anytime TD
       status: pending
